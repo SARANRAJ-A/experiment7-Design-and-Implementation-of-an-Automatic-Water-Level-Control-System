@@ -176,6 +176,8 @@ GND  ---| GND                |
 ---
 
 ## Expected Output
+<img width="595" height="442" alt="image" src="https://github.com/user-attachments/assets/65dcf393-2f4f-430a-9318-a9069b1dbe52" />
+
 
 ### Low Water Level
 
